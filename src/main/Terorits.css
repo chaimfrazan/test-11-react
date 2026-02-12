@@ -1,0 +1,33 @@
+.main {
+  background-color: white;
+  border-radius: 10px;
+  min-height: 50vh;
+  padding: 25px;
+  margin: 20px;
+}
+
+
+.main h2{
+margin: 10px;
+}
+
+
+.name {
+  font-size: 20px;
+}
+.tableHeader{
+background-color: rgb(224, 224, 224);
+}
+
+
+
+.table{
+border: 1px solid gray;
+margin-top: 20px;
+}
+
+
+.attack{
+  background-color: rgb(68, 68, 124);
+  color: white;
+}

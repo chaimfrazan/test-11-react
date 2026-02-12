@@ -15,3 +15,37 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
 # test-11-react
+
+
+
+<!-- import "./Form.css";
+
+function Form({ form ,setForm }) {
+  function handleChange(e) {
+    const { name, value } = e.target;
+    setForm((prev) => ({ ...prev, [name]: value }));
+  }
+  
+    function handleSubmit(e) {
+        e.preventDefault()
+        console.log(form)
+    }
+
+
+
+
+// {
+//     const [form, setForm] = useState({
+//       name: "",
+//       email: "",
+//       password: "",
+//     });
+//   import { useState } from "react";
+//   import Form from "./form/Form";
+//   <Form form={form} setForm={setForm} />
+// }
+
+
+
+
+ -->
